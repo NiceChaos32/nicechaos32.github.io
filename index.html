@@ -1,11 +1,63 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
-    <title>ijsjsugsiwhfiek</title>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проекты</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #111113;
+      color: #e4e4e7;
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 28px; margin-bottom: 8px; color: #ffffff; }
+    .subtitle { color: #a1a1aa; margin-bottom: 32px; font-size: 15px; }
+    .project-card {
+      display: block;
+      background: #18181b;
+      border: 1px solid #27272a;
+      border-radius: 8px;
+      padding: 20px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .project-card:hover { border-color: #52525b; }
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .project-title { font-size: 18px; font-weight: 600; color: #ffffff; }
+    .badge {
+      font-size: 12px;
+      padding: 2px 8px;
+      background: #27272a;
+      color: #a1a1aa;
+      border-radius: 4px;
+    }
+    .project-desc { color: #a1a1aa; font-size: 14px; }
+  </style>
 </head>
 <body>
-    <h1>Hello, World!</h1>
-    <p>l</p>
+  <div class="container">
+    <h1>Мои проекты</h1>
+    <p class="subtitle">Список игровых серверов и разработок</p>
+
+    <a href="fortunepillars.html" class="project-card">
+      <div class="project-header">
+        <span class="project-title">Fortune Pillars</span>
+        <span class="badge">Minecraft 1.21.x</span>
+      </div>
+      <p class="project-desc">
+        Мини-игра на высоких столбах со случайным лутом каждые несколько секунд. 
+        Выживает последний оставшийся игрок.
+      </p>
+    </a>
+  </div>
 </body>
 </html>
